@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<opencv_storage>
+<stage8>
+  <maxWeakCount>4</maxWeakCount>
+  <stageThreshold>-2.2323217988014221e-01</stageThreshold>
+  <weakClassifiers>
+    <_>
+      <internalNodes>
+        0 -1 169802 -7.6272082515060902e-03</internalNodes>
+      <leafValues>
+        9.1304349899291992e-01 -3.1343284249305725e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 80027 6.1030071228742599e-03</internalNodes>
+      <leafValues>
+        -5.3183519840240479e-01 6.0799980163574219e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 786160 4.4991786126047373e-04</internalNodes>
+      <leafValues>
+        3.9579987525939941e-01 -9.2106586694717407e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 2306590 3.4650892484933138e-04</internalNodes>
+      <leafValues>
+        4.0326672792434692e-01 -8.6119216680526733e-01</leafValues></_></weakClassifiers></stage8>
+</opencv_storage>
