@@ -1,0 +1,4 @@
+"myenv/" 
+"*.dll" 
+"*.lib" 
+"*.pyd" 
